@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pago de entradas</title>
+    <link rel="icon" type="image/png" href="./imagenes/esta.png"/>
+    <link href="./css/disenoPago.css?v=3" rel="stylesheet">
+    <link href="./css/global.css" rel="stylesheet"> 
+    <link href="./css/compraCorrecta.css" rel="stylesheet">
+</head>
+<body>
+    <div class="container">
+        <!-- Lado izquierdo -->
+        <div class="left">
+            <h1>¡¡¡Reserva exitosa!!!</h1>
+            <!-- Información de pago -->
+            <div id="infoPago" class="info-pago" style="display:block;">
+                <h3>Datos para la transferencia</h3>
+                <p><strong>Alias:</strong> alias.mp/p>
+                <p><strong>CBU:</strong> XXXXXXXXXXXXXX</p>
+                <p><strong>CUIT:</strong> XXXXXXXXXXXX</p>
+                <p><strong>Nombre:</strong> (Su nombre)</p>
+                <p><strong>Banco:</strong> (nombre banco)</p>
+
+                <h3>Pasos a seguir:</h3>
+                <ol>
+                    <li>Transferir el monto que figura en total de compra.</li>
+                    <li>Enviar el comprobante a nuestro contacto.<br>
+                        Mail: <a href="mailto:Gmail@gmail.com">Gmail@gmail.com</a><br>
+                        WhatsApp: <a href="https://wa.me/1111111111" target="_blank">+1111111111</a>
+                    </li>
+                    <li>Luego te confirmaremos la correcta recepción de la transferencia.</li>
+                    <li>Serás anotado en una lista para la entrada de la fiesta.</li>
+                </ol>
+            </div> 
+            <a id="botonCompra" class="btn" href="metodoPago.html">
+            <button id="volverAcomprar" type="button">Volver a Comprar</button>
+            </a>
+        </div>
+        
+
+
+        <!-- Lado derecho 
+        <div class="right">
+            <form action="./php/guardar.php" method="POST">
+                <label>Nombre:</label>
+                <input type="text" id="nombre" name="nombre" placeholder="(obligatorio)"required>
+
+                <label>Apellido:</label>
+                <input type="text" id="apellido" name="apellido" placeholder="(obligatorio)"required>
+
+                <label>Fecha de nacimiento:</label>
+                <input type="date" id="fechaNacimiento" name="fechaNacimiento"required>
+
+                <label>Email:</label>
+                <input type="email" id="email" name="email" placeholder="(obligatorio)"required>
+
+                <label>Cantidad:</label>
+                <select id="opciones" name="cantidad"></select>
+
+                <label>Disponibilidad:</label>
+                <meter id="disponibilidad" value="0" min="0" max="100"></meter>
+                <span id="textoDisponibles"></span>
+
+                <p id="total"></p>
+                <button id="confirmar" type="submit">Confirmar</button>
+
+                <div class="info-container">
+                <button id="infoBtn" type="button">AVISO IMPORTANTE</button>
+                    <div id="infoText" class="info-text">
+                        La entrada anticipada online te asegura tu lugar hasta las 2:30 a.m..
+                        Después de ese horario, el ingreso estará sujeto a la capacidad del lugar.
+                        Las entradas en PUERTA tienen un valor de $13.000 y estarán disponibles solo según disponibilidad y capacidad.
+                    </div>
+                </div>
+
+            </form>
+        </div>
+        -->
+    </div>
+
+    <div id="walletBrick_container"></div>
+    <script src="https://sdk.mercadopago.com/js/v2"></script>
+    <script src="./js/metodoPago.js" defer></script>
+</html>

@@ -1,0 +1,126 @@
+/* Fondo general */
+body {
+    margin: 0;
+    font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+    background: linear-gradient(135deg, #004aad, #ffcc00); /* Azul y amarillo */
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: #333;
+}
+
+/* Contenedor principal */
+.dashboard-container {
+    background: white;
+    padding: 40px;
+    border-radius: 20px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+    width: 95%;
+    max-width: 1000px;
+    text-align: center;
+    animation: fadeIn 0.8s ease-in-out;
+}
+
+/* Títulos */
+h1 {
+    margin-bottom: 10px;
+    color: #004aad;
+}
+
+p {
+    margin-bottom: 20px;
+    font-size: 16px;
+    color: #555;
+}
+
+/* Tabla */
+.styled-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-bottom: 25px;
+    font-size: 15px;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+}
+
+.styled-table thead {
+    background: #004aad;
+    color: white;
+}
+
+.styled-table th, .styled-table td {
+    padding: 12px 15px;
+    text-align: center;
+}
+
+.styled-table tbody tr:nth-child(even) {
+    background: #f8f8f8;
+}
+
+.styled-table tbody tr:hover {
+    background: #e9f0ff;
+    transition: 0.3s;
+}
+
+/* Botones */
+.btn {
+    padding: 8px 14px;
+    margin: 3px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 14px;
+    font-weight: bold;
+    transition: 0.3s;
+    color: #fff;
+}
+
+/* Botón Editar */
+.btn.editar {
+    background: linear-gradient(135deg, #28a745, #218838);
+}
+.btn.editar:hover {
+    background: linear-gradient(135deg, #218838, #28a745);
+    transform: scale(1.05);
+}
+
+/* Botón Eliminar */
+.btn.eliminar {
+    background: linear-gradient(135deg, #ff4b2b, #c82333);
+}
+.btn.eliminar:hover {
+    background: linear-gradient(135deg, #c82333, #ff4b2b);
+    transform: scale(1.05);
+}
+
+/* Botón logout */
+.logout-btn {
+    display: inline-block;
+    padding: 12px 20px;
+    background: linear-gradient(135deg, #ff416c, #ff4b2b);
+    color: white;
+    border-radius: 12px;
+    text-decoration: none;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.logout-btn:hover {
+    background: linear-gradient(135deg, #ff4b2b, #ff416c);
+    transform: scale(1.05);
+}
+
+/* Mensaje vacío */
+.empty {
+    font-size: 16px;
+    color: #777;
+    margin: 20px 0;
+}
+
+/* Animación */
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(-20px); }
+    to { opacity: 1; transform: translateY(0); }
+}
